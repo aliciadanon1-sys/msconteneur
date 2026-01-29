@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prendre RDV — Pixel Flow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <div class="brand">
+      <h1 class="brand-title">
+        <a href="index.html" class="brand-link" aria-label="Accueil Pixel Flow">
+          <img src="MS Conteneur Solidaire _ Bron _ Facebook et 2 pages de plus - Profil 1 – Microsoft​ Edge 14_01_2026 11_22_57.png" alt="Pixel Flow" class="logo" loading="lazy">
+        </a>
+      </h1>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="services.html">Nos Services</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="Demandez-un dévis.html" class="active btn">Demandez un dévis</a></li>
+    </ul>
+  </nav>
+  <div class="hero-content">
+    <h2>Demande de devis en ligne</h2>
+    <p>Remplissez le formulaire ci‑dessous et recevez votre devis sous 48h.</p>
+  </div>
+</header>
+<main>
+<section class="contact container">
+    <form id="devis-form" class="form-devis" action="https://formsubmit.co/MS-Conteneur-Solidaire@europe.com" method="post" novalidate
+      data-emailjs-service="service_xxx"
+      data-emailjs-template="template_xxx"
+      data-emailjs-user="user_xxx">
+    <!-- Envoi vers MS-Conteneur-Solidaire@europe.com via FormSubmit -->
+    <!-- Champs cachés pour FormSubmit -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="Nouvelle demande de devis">
+    <input type="hidden" name="_next" value="merci.html">
+    <input type="hidden" name="_replyto" id="_replyto_devis" value="">
+    <div class="form-card">
+      <h3 class="form-title">Demande de devis en ligne</h3>
+
+      <!-- Section 1: Conteneurs souhaités -->
+      <div class="section-card">
+        <h4 class="section-title">Conteneurs souhaités</h4>
+        <div class="form-group">
+          <label for="product">Ajouter des produits <span class="req">*</span></label>
+          <select id="product" name="product" required>
+            <option value="" disabled selected>Rechercher votre produit</option>
+            <option value="conteneur-10">Conteneur 10' - 3 m</option>
+            <option value="conteneur-20">Conteneur 20' - 6 m</option>
+            <option value="conteneur-40">Conteneur 40' - 12 m</option>
+            <option value="conteneur-special">Conteneur spécial</option>
+            <option value="conteneur-special">Autre</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Section 2: Livraison -->
+      <div class="section-card">
+        <h4 class="section-title">Comment souhaitez-vous être livré ?</h4>
+        <div class="form-group">
+          <label for="transport">Transport <span class="req">*</span></label>
+          <select id="transport" name="transport" required>
+            <option value="transport-dechargement" selected>Transport avec déchargement</option>
+            <option value="transport-non-dechargement">Transport sans déchargement</option>
+            <option value="retrait">Retrait sur site</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Section 3: Contact -->
+      <div class="section-card">
+        <h4 class="section-title">Contact pour vous envoyer le devis</h4>
+        <div class="form-row responsive-row">
+          <div class="form-group">
+            <label for="prenom">Prénom <span class="req">*</span></label>
+            <input id="prenom" name="prenom" type="text" placeholder="Votre prénom" required>
+          </div>
+          <div class="form-group">
+            <label for="nom">Nom <span class="req">*</span></label>
+            <input id="nom" name="nom" type="text" placeholder="Votre nom" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email-devis">Email <span class="req">*</span></label>
+          <input id="email-devis" name="email" type="email" placeholder="votre@email.com" required>
+        </div>
+      </div>
+
+      <div class="form-actions form-actions-right">
+        <button type="submit" class="btn-primary">Demandez un devis</button>
+      </div>
+    </div>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-left">
+      <p>33 RUE DE REIMS, Bron, France</p>
+      <p>
+         <img src="whatsapp.jpg" alt="WhatsApp" class="whatsapp-icon" loading="lazy" style="height:30px;vertical-align:middle;border-radius:4px;">
+        <a href="tel:+33780916522">+33 7 80 91 65 22</a>
+        <a href="https://wa.me/33780916522" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" style="margin-left:8px;vertical-align:middle;">
+        </a>
+      </p>
+       <p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=MS-Conteneur-Solidaire@europe.com" target="_blank" rel="noopener noreferrer">MS-Conteneur-Solidaire@europe.com</a></p>
+      <p style="margin-top:8px;">&copy; 2026 MS CONTENEUR SOLIDAIRE — Tous droits réservés.</p>
+    </div>
+    <a href="https://www.trustpilot.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Trustpilot">
+        <img src="Trustpilot.jpg" alt="Trustpilot" class="trustpilot-logo" loading="lazy">
+      </a>
+    <div class="footer-links">
+      <a href="mentions.html">Mentions légales</a>
+      <a href="privacy.html">Politique de confidentialité</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/share/1ARbcN2uhW/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12.07C22 6.48 17.52 2 11.93 2 6.34 2 1.86 6.48 1.86 12.07c0 4.99 3.66 9.13 8.44 9.92v-7.03H8.08v-2.89h2.22V9.41c0-2.2 1.31-3.41 3.32-3.41.96 0 1.97.17 1.97.17v2.17h-1.11c-1.1 0-1.44.68-1.44 1.38v1.66h2.45l-.39 2.89h-2.06v7.03c4.78-.79 8.44-4.93 8.44-9.92z"/></svg>
+        <span>Facebook</span>
+      </a>
+    </div>
+  </div>
+</footer>
+<!-- EmailJS SDK (remplacez les valeurs data-emailjs-* sur le formulaire par vos identifiants) -->
+<script src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const form = document.getElementById('devis-form');
+  if(!form) return;
+
+  // init EmailJS if user id provided
+  var ejUser = form.dataset.emailjsUser;
+  if(ejUser && window.emailjs && !emailjs.__initialized){ try{ emailjs.init(ejUser); emailjs.__initialized = true; }catch(e){} }
+
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const endpoint = form.action;
+
+  const resultDiv = document.createElement('div');
+  resultDiv.id = 'form-result-msg';
+  resultDiv.style.marginTop = '12px';
+  form.appendChild(resultDiv);
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    // fill reply-to so the received email has the user's address as reply-to
+    var emailField = form.querySelector('#email-devis');
+    var replyElem = document.getElementById('_replyto_devis');
+    if(replyElem && emailField){ replyElem.value = emailField.value || ''; }
+    submitBtn.disabled = true;
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = 'Envoi...';
+
+    // Try EmailJS first if configured
+    var service = form.dataset.emailjsService;
+    var template = form.dataset.emailjsTemplate;
+    if(service && template && window.emailjs){
+      emailjs.sendForm(service, template, form)
+        .then(function(){
+          resultDiv.textContent = 'Merci — votre demande a été envoyée.';
+          resultDiv.className = 'form-result success';
+          form.reset();
+        }, function(){
+          resultDiv.textContent = "Erreur lors de l'envoi via EmailJS. Tentative fallback...";
+          resultDiv.className = 'form-result error';
+          // fallback to FormSubmit
+          fallbackSubmit();
+        })
+        .finally(function(){ submitBtn.disabled = false; submitBtn.textContent = originalText; });
+      return;
+    }
+
+    // Fallback: submit to FormSubmit
+    function fallbackSubmit(){
+      const fd = new FormData(form);
+      fetch(endpoint, { method: 'POST', body: fd })
+        .then(response => {
+          if (response.ok) {
+            resultDiv.textContent = 'Merci — votre demande a été envoyée.';
+            resultDiv.className = 'form-result success';
+            form.reset();
+          } else {
+            return response.text().then(t => { throw new Error(t || 'Erreur lors de l\'envoi'); });
+          }
+        })
+        .catch(() => {
+          resultDiv.textContent = "Erreur lors de l'envoi. Réessayez plus tard.";
+          resultDiv.className = 'form-result error';
+        })
+        .finally(() => { submitBtn.disabled = false; submitBtn.textContent = originalText; });
+    }
+
+    fallbackSubmit();
+  });
+});
+</script>
+</body>
+</html>
